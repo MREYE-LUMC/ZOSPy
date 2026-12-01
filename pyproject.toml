@@ -140,7 +140,7 @@ allowed-confusables = ["µ"]
     "implicit-namespace-package", # Do not require __init__.py
     "unnecessary-assign",
     "assert",   # Allow use of assert
-    "TCH",    # Do not require type checking blocks
+    "TC",    # Do not require type checking blocks
     "print",   # Allow use of print
 ]
 "**/tests/**" = [
