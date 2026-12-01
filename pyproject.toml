@@ -100,11 +100,11 @@ generate = "python scripts/generate_test_reference_data {args}"
 ## Formatting using hatch check
 [tool.hatch.envs.hatch-check-code]
 config-path = "ruff_defaults.toml"
-dependencies = ["ruff==0.17.3"]
+dependencies = ["ruff==0.17.6"]
 
 [tool.hatch.envs.hatch-check-fmt]
 config-path = "ruff_defaults.toml"
-dependencies = ["ruff==0.17.3"]
+dependencies = ["ruff==0.17.6"]
 
 # Linting and formatting options
 [tool.ruff]
@@ -140,7 +140,7 @@ allowed-confusables = ["µ"]
     "implicit-namespace-package", # Do not require __init__.py
     "unnecessary-assign",
     "assert",   # Allow use of assert
-    "TCH",    # Do not require type checking blocks
+    "TC",    # Do not require type checking blocks
     "print",   # Allow use of print
 ]
 "**/tests/**" = [
